@@ -11,7 +11,7 @@ Cada jogo testado tem um plano de teste, um checklist de compatibilidade e os bu
 |---|---|
 | Máquina | Dell G15 |
 | Sistema | Windows 11 |
-| GPU | NVIDIA RTX 3050 (notebook) |
+| GPU | NVIDIA RTX 3050 6gb vram (notebook) |
 | RAM | 16 GB |
 | Tela | 1920x1080 |
 | Entrada | Teclado e mouse, controle Xbox (quando o jogo suporta) |
